@@ -141,14 +141,14 @@ MonoBehaviour:
       collisionToggle: 0
       angleLimitToggle: 0
       stiffness:
-        value: 0.43
-        curveEnabled: 0
+        value: 1
+        curveEnabled: 1
         curve:
           serializedVersion: 2
           m_Curve:
           - serializedVersion: 3
             time: 0
-            value: 1
+            value: 0.5027027
             inSlope: 0
             outSlope: 0
             tangentMode: 0
